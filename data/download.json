@@ -1,0 +1,25 @@
+{
+  "version": "Windows Alpha · Playable Demo",
+  "buildLabel": "Windows 10/11 (64-bit) · Portable ZIP",
+  "fileSize": "GitHub Releases",
+  "downloadUrl": "https://github.com/historynsixty-pixel/worldspear-web/releases/latest",
+  "releaseNotesUrl": "https://github.com/historynsixty-pixel/worldspear-web/releases",
+  "ctaLabel": "Download Worldspear (Windows Alpha)",
+  "quickStart": [
+    {
+      "step": "01",
+      "title": "Download",
+      "detail": "Pull the latest Windows 64-bit Alpha archive from GitHub Releases."
+    },
+    {
+      "step": "02",
+      "title": "Unzip",
+      "detail": "Extract the ZIP to any local folder — no installer or launcher needed."
+    },
+    {
+      "step": "03",
+      "title": "Click Play",
+      "detail": "Run Worldspear.exe to enter Fenwick, Hearthford, and Gravesong Deep."
+    }
+  ]
+}
