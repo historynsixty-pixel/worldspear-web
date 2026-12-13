@@ -1,26 +1,26 @@
 {
-  "version": "Windows Alpha · Playable Demo",
-  "buildLabel": "Windows 10/11 (64-bit) · Portable ZIP",
-  "fileSize": "",
-  "downloadUrl": "",
+  "version": "Windows Alpha · Co-op Demo (13 Dec 2026)",
+  "buildLabel": "Windows 10/11 (64-bit) · 5-part ZIP + joiner",
+  "fileSize": "8.7 GB",
+  "downloadUrl": "https://github.com/historynsixty-pixel/worldspear-web/releases/tag/alpha-2026-12-13",
   "releaseNotesUrl": "https://github.com/historynsixty-pixel/worldspear-web/releases",
   "ctaLabel": "Download Worldspear (Windows Alpha)",
   "quickStart": [
     {
       "step": "1",
       "title": "Download",
-      "detail": "Save the Windows Alpha ZIP."
+      "detail": "Get all five Worldspear-Windows-Alpha.zip.00N parts and Join-Worldspear.bat into one folder."
     },
     {
       "step": "2",
-      "title": "Extract",
-      "detail": "Extract all files to a folder."
+      "title": "Join & Extract",
+      "detail": "Double-click Join-Worldspear.bat, then Extract All on the zip it makes."
     },
     {
       "step": "3",
       "title": "Click Play & Join Co-Op",
-      "detail": "Open Worldspear.exe from the extracted folder."
+      "detail": "Open Worldspear\\Worldspear.exe. It finds the live co-op server by itself."
     }
   ],
-  "url": ""
+  "url": "https://github.com/historynsixty-pixel/worldspear-web/releases/tag/alpha-2026-12-13"
 }
